@@ -1,0 +1,223 @@
+{
+    "slug": "exhale",
+    "header": {
+      "title": "Exhale",
+      "date": "November 13, 2026",
+      "intro": "This page is the written version of the video I made for Exhale. Everything below is a snapshot from **November 13, 2026**. It’s free, with no signup, and you’re welcome to share it with your team."
+    },
+    "scorecard": {
+      "rows": [
+        {
+          "check": "Rating",
+          "result": "4.6 from 11 reviews",
+          "status": "strong"
+        },
+        {
+          "check": "Reviews with written text",
+          "result": "8 of 11",
+          "status": "room_to_grow"
+        },
+        {
+          "check": "Reviews with photos",
+          "result": "**0 of 11**",
+          "status": "opportunity"
+        },
+        {
+          "check": "Most recent review",
+          "result": "About 3 months ago",
+          "status": "room_to_grow"
+        },
+        {
+          "check": "Owner replies",
+          "result": "0 of 11",
+          "status": "opportunity"
+        },
+        {
+          "check": "Profile audit score",
+          "result": "68%",
+          "status": "room_to_grow"
+        },
+        {
+          "check": "Local map scan (1 search, 5 mile radius)",
+          "result": "Average position 21, 0% share of top 3",
+          "status": "opportunity"
+        }
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/ExhaleGMBAuditNumber.png",
+        "alt": "Google Business Profile audit for Exhale showing a 68% score",
+        "caption": "Profile audit, November 13, 2026"
+      }
+    },
+    "whats_working": {
+      "title": "What’s already working",
+      "paragraphs": [
+        "**11 reviews** with a **4.6 rating**, and 8 of them include written text. The most recent was left about 3 months ago, and you’ve been running the business for 6 years and 4 months."
+      ]
+    },
+    "profile_health": {
+      "rows": [
+        {
+          "priority": "Medium 🟠",
+          "finding": "No attributes listed",
+          "why_it_helps": "Attributes tell customers more about your business at a glance",
+          "what_to_do": "Add the attributes that fit your business"
+        },
+        {
+          "priority": "Medium 🟠",
+          "finding": "3 photos",
+          "why_it_helps": "More real photos give clients a better view of your business",
+          "what_to_do": "Add team, office and work photos until you’re past 10"
+        },
+        {
+          "priority": "Low 🟡",
+          "finding": "All 16 services have no description",
+          "why_it_helps": "A short description tells customers what’s included and adds relevant wording to the profile",
+          "what_to_do": "Add a one-line description to each service"
+        },
+        {
+          "priority": "Low 🟡",
+          "finding": "No videos",
+          "why_it_helps": "A short video gives customers a better feel for the business",
+          "what_to_do": "Add a short video of the team at work or a finished job"
+        },
+        {
+          "priority": "Low 🟡",
+          "finding": "No UTM tracking on the website link",
+          "why_it_helps": "Shows in analytics which visits come from your profile",
+          "what_to_do": "Add UTM parameters to the website link"
+        },
+        {
+          "priority": "Low 🟡",
+          "finding": "No posts found in the last 30 days",
+          "why_it_helps": "Regular posts keep a profile active",
+          "what_to_do": "Post once a month: a tip, a service update or an offer"
+        }
+      ]
+    },
+    "reviews": {
+      "title": "What we found in the reviews",
+      "paragraphs": [
+        "**Eight of the 11 reviews** include written text, and 3 are star ratings only. None of the 11 include a photo. The most recent was left about **3 months ago**.",
+        "No review has an owner reply yet, so **all 11 are waiting for a thank-you**. Written reviews matter because both Google and future clients read them to understand what you do.",
+        "Eleven reviews in 6 years and 4 months is a small number, so there’s room for more happy clients to be heard.",
+        "According to Whitespark’s Local Search Ranking Factors Report, **reviews make up about 20% of local pack ranking** weight."
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/ExhalePictureOfReviews.png",
+        "alt": "Google reviews for Exhale showing a 4.6 rating, some written text, no photos and no owner replies",
+        "size": "small"
+      }
+    },
+    "map_scan": {
+      "title": "Local map scan 🗺️📍",
+      "intro": "We scanned one search around your location, covering a **5 mile radius** area:",
+      "scans": [
+        {
+          "keyword": "home maintenance service near me",
+          "images": [
+            {
+              "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/ExhaleMapScanTitle.png",
+              "alt": "Scan report for “home maintenance service near me” showing ARP, ATRP and SoLV scores",
+              "border": false
+            },
+            {
+              "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/ExhaleMapScanMap.png",
+              "alt": "Map of search rankings across the Raleigh grid for “home maintenance service near me”",
+              "border": false
+            }
+          ]
+        }
+      ],
+      "caveat": "For “home maintenance service near me”, Exhale had an average position of about 21 across the grid and a 0% share of the top 3. Your clients may also find you through your website, referrals and word of mouth. This is a snapshot of one search on one day, so treat it as a starting point, not a verdict."
+    },
+    "scan_recommendations": {
+      "title": "What the scan recommends",
+      "paragraphs": [
+        "**Reviews.** This is an automated list from the scan tool, not a statement from Google. Review volume is the point it comes back to most. It lists five nearby businesses with between 29 and 47 reviews, and for each one it suggests building up your review count and your customer feedback.",
+        "**Competitors.** Some of those businesses hold lower ratings, such as 4.5 and 4.7, and others hold 5.0. The tool treats the ones with fewer reviews as within reach if the number of reviews on your profile grows.",
+        "**Rating.** The tool mentions your 4.6 rating and suggests that strong customer service and a steady stream of new positive feedback can lift it.",
+        "**Visibility.** Your Share of Local Voice is 0%, meaning the profile did not appear in the top 3 results across the grid for this search."
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/ExhaleScanRecommendation.png",
+        "alt": "Scan tool recommendations for Exhale listing nearby competitors with their ratings and review counts",
+        "border": false
+      }
+    },
+    "strong_review": {
+      "note": "The reviews that tend to help the most do three things: **they name the service, include a photo, and get an owner reply**. Customers can also tap the service they received right in the Google form. Exhale already has written reviews on most of the 11, so a photo, the service name and an owner reply on each one would complete the set.",
+      "example_images": [
+        {
+          "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/reviewHierarchy.png",
+          "alt": "Review hierarchy graphic showing what makes a Google review stronger",
+          "size": "medium",
+          "border": false
+        },
+        {
+          "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/ExhaleExampleComment.png",
+          "alt": "Example five-star Google review that names the service, home maintenance",
+          "size": "medium",
+          "border": false
+        }
+      ]
+    },
+    "free_steps": {
+      "title": "Three steps you can take this week",
+      "steps": [
+        "Ask your next few happy clients for a short review that mentions the service they received, such as home maintenance, and a photo of the finished work if they’re comfortable. None of the 11 reviews have a photo yet.",
+        "Add the attributes that fit your business, and add photos until you’re past 10 (you have 3).",
+        "Reply to the 11 reviews still waiting for a thank-you, and publish a Google post, such as a maintenance tip or a service update."
+      ]
+    },
+    "could_mean": {
+      "paragraphs": [
+        "You already have years of experience behind the business. The next step is making that visible. When someone in Raleigh compares a few property management and home maintenance companies, the profile that shows **reviews naming the services, real photos, and owners who reply** is easier to trust and easier to choose. In practice that means:"
+      ],
+      "bullets": [
+        "A profile that shows **what you do, not just a star rating**",
+        "Every client getting a thank-you",
+        "A profile that stays active month after month"
+      ]
+    },
+    "how_it_works": {
+      "title": "How Biz{{Simpler}} can help Exhale",
+      "intro": [
+        "**BizSimpler** makes that process easier. We send review requests that guide your clients to **pick the service, add a photo and share their experience** in their own words.",
+        "We manage the photos, and the client approves every review. **You get a steady flow of reviews that follow the way Google likes it.**"
+      ],
+      "rows": [
+        {
+          "feature": "Guided review requests",
+          "what_it_does": "Clients tap the service, add text and a photo",
+          "what_it_does_for_you": "Reviews that name your services, not just stars"
+        },
+        {
+          "feature": "Photo management",
+          "what_it_does": "We help collect and manage client photos",
+          "what_it_does_for_you": "A profile that shows real work"
+        },
+        {
+          "feature": "Automatic replies",
+          "what_it_does": "Every review gets a thank-you",
+          "what_it_does_for_you": "No client left unanswered"
+        },
+        {
+          "feature": "Personal message from you",
+          "what_it_does": "A voice or video thank-you for each client",
+          "what_it_does_for_you": "Clients feel noticed and more likely to leave a review"
+        },
+        {
+          "feature": "Customer approves every review",
+          "what_it_does": "Nothing posts without a person’s say-so",
+          "what_it_does_for_you": "Reviews stay honest and the way Google likes it"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "See how it would work for {{Exhale}}",
+      "subtext": "A short demo, built around your reviews and your profile.",
+      "button_text": "Book a demo",
+      "button_url": "https://cal.com/onekadian/bizsimpler"
+    }
+  }

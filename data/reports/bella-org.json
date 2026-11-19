@@ -1,0 +1,204 @@
+{
+    "slug": "bella-org",
+    "header": {
+      "title": "Bella Org",
+      "date": "November 18, 2026",
+      "intro": "This page is the written version of the video I made for Bella Org. Everything below is a snapshot from **November 18, 2026**. It’s free, with no signup, and you’re welcome to share it with your team."
+    },
+    "scorecard": {
+      "rows": [
+        {
+          "check": "Rating",
+          "result": "5.0 from 65 reviews",
+          "status": "strong"
+        },
+        {
+          "check": "Reviews with written text",
+          "result": "About 80% of 65",
+          "status": "strong"
+        },
+        {
+          "check": "Reviews with photos",
+          "result": "**2 of 65**",
+          "status": "opportunity"
+        },
+        {
+          "check": "Most recent review",
+          "result": "2 days ago",
+          "status": "strong"
+        },
+        {
+          "check": "Owner replies",
+          "result": "About 80% of 65",
+          "status": "strong"
+        },
+        {
+          "check": "Profile audit score",
+          "result": "88%",
+          "status": "strong"
+        },
+        {
+          "check": "Local map scan (1 search, 5 mile radius)",
+          "result": "Average position 11.18, 4.08% share of top 3",
+          "status": "opportunity"
+        }
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/BellaOrgGMBAuditNumber.png",
+        "alt": "Google Business Profile audit for Bella Org showing an 88% score",
+        "caption": "Profile audit, November 18, 2026"
+      }
+    },
+    "whats_working": {
+      "title": "What’s already working",
+      "paragraphs": [
+        "**65 reviews**, all five stars, and about 80% include written text. You reply to about 80% of them, the most recent review came in **2 days ago**, and you’ve been running the business for 9 years and 2 months."
+      ]
+    },
+    "profile_health": {
+      "rows": [
+        {
+          "priority": "Low 🟡",
+          "finding": "No videos",
+          "why_it_helps": "A short video gives customers a better feel for the business",
+          "what_to_do": "Add a short video of the team at work or a finished job"
+        },
+        {
+          "priority": "Low 🟡",
+          "finding": "No UTM tracking on the website link",
+          "why_it_helps": "Shows in analytics which visits come from your profile",
+          "what_to_do": "Add UTM parameters to the website link"
+        },
+        {
+          "priority": "Low 🟡",
+          "finding": "No posts found in the last 30 days",
+          "why_it_helps": "Regular posts keep a profile active",
+          "what_to_do": "Post once a month: a tip, a service update or an offer"
+        }
+      ]
+    },
+    "reviews": {
+      "title": "What we found in the reviews",
+      "paragraphs": [
+        "**About 80% of the 65 reviews** include written text, and the most recent was left 2 days ago. Only **2 of the 65** include a photo.",
+        "You reply to about 80% of your reviews, which leaves roughly one in five waiting for a thank-you. Written reviews matter because both Google and future clients read them to understand what you do.",
+        "According to Whitespark’s Local Search Ranking Factors Report, **reviews make up about 20% of local pack ranking** weight."
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/BellaOrgPictureOfReviews.png",
+        "alt": "Google reviews for Bella Org showing five-star ratings with written text, two photos and owner replies",
+        "size": "small"
+      }
+    },
+    "map_scan": {
+      "title": "Local map scan 🗺️📍",
+      "intro": "We scanned one search around your location, covering a **5 mile radius** area:",
+      "scans": [
+        {
+          "keyword": "professional organizer near me",
+          "images": [
+            {
+              "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/BellaOrgMapScanTitle.png",
+              "alt": "Scan report for “professional organizer near me” showing ARP, ATRP and SoLV scores",
+              "border": false
+            },
+            {
+              "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/BellaOrgMapScanMap.png",
+              "alt": "Map of search rankings across the New York City grid for “professional organizer near me”",
+              "border": false
+            }
+          ]
+        }
+      ],
+      "caveat": "For “professional organizer near me”, Bella Org had an average position of about 11 across the grid and showed in the top 3 for about 4% of it. Your clients may also find you through your website, referrals and word of mouth. This is a snapshot of one search on one day, so treat it as a starting point, not a verdict."
+    },
+    "scan_recommendations": {
+      "title": "What the scan recommends",
+      "paragraphs": [
+        "**Competitors.** This is an automated list from the scan tool, not a statement from Google. It lists five nearby businesses. One holds about 63% of the top 3 share with 79 reviews, and the tool calls it the market leader.",
+        "**Reviews.** Several of the others have fewer reviews than your 65, from 17 to 48, and the tool suggests using your higher count and consistent 5-star rating to build trust and outrank them. It also suggests closing the review gap with the leader.",
+        "**Reviews are not the whole story.** One business with only 2 reviews holds about 37% of the top 3 share. The tool reads that as a sign of strong local SEO and suggests looking at service area settings to improve your reach.",
+        "**Visibility.** Your Share of Local Voice is 4.08%, meaning the profile appeared in the top 3 results on a small part of the grid for this search. The tool also suggests more local content and engagement."
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/BellaOrgScanRecommendation.png",
+        "alt": "Scan tool recommendations for Bella Org listing nearby businesses with their share of local voice and review counts",
+        "border": false
+      }
+    },
+    "strong_review": {
+      "note": "The reviews that tend to help the most do three things: **they name the service, include a photo, and get an owner reply**. Customers can also tap the service they received right in the Google form. Bella Org already has written reviews and replies on most of the 65, so a photo and the service name on each new review would complete the set.",
+      "example_images": [
+        {
+          "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/reviewHierarchy.png",
+          "alt": "Review hierarchy graphic showing what makes a Google review stronger",
+          "size": "medium",
+          "border": false
+        },
+        {
+          "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/BellaOrgExampleComment.png",
+          "alt": "Example five-star Google review that names the service, unpacking services",
+          "size": "medium",
+          "border": false
+        }
+      ]
+    },
+    "free_steps": {
+      "title": "Three steps you can take this week",
+      "steps": [
+        "Ask your next few happy clients for a short review that mentions the service they received, such as unpacking services, and a photo of the finished space. Only 2 of your 65 reviews have a photo.",
+        "Add a short video of your team at work to the profile, and add UTM parameters to your website link so visits from your profile show up in analytics.",
+        "Reply to the reviews still waiting for a thank-you, and publish a Google post, such as a before-and-after or an organizing tip."
+      ]
+    },
+    "could_mean": {
+      "paragraphs": [
+        "You already have the hardest part, which is a large base of happy clients and a steady flow of new reviews. The next step is making that visible. When someone in New York City compares a few professional organizers, the profile that shows **reviews naming the services, real photos, and owners who reply** is easier to trust and easier to choose. In practice that means:"
+      ],
+      "bullets": [
+        "A profile that shows **what you do, not just a star rating**",
+        "Photos on more of your reviews",
+        "A profile that stays active month after month"
+      ]
+    },
+    "how_it_works": {
+      "title": "How Biz{{Simpler}} can help Bella Org",
+      "intro": [
+        "**BizSimpler** makes that process easier. We send review requests that guide your clients to **pick the service, add a photo and share their experience** in their own words.",
+        "We manage the photos, and the client approves every review. **You get a steady flow of reviews that follow the way Google likes it.**"
+      ],
+      "rows": [
+        {
+          "feature": "Guided review requests",
+          "what_it_does": "Clients tap the service, add text and a photo",
+          "what_it_does_for_you": "Reviews that name your services, not just stars"
+        },
+        {
+          "feature": "Photo management",
+          "what_it_does": "We help collect and manage client photos",
+          "what_it_does_for_you": "A profile that shows real work"
+        },
+        {
+          "feature": "Automatic replies",
+          "what_it_does": "Every review gets a thank-you",
+          "what_it_does_for_you": "No client left unanswered"
+        },
+        {
+          "feature": "Personal message from you",
+          "what_it_does": "A voice or video thank-you for each client",
+          "what_it_does_for_you": "Clients feel noticed and more likely to leave a review"
+        },
+        {
+          "feature": "Customer approves every review",
+          "what_it_does": "Nothing posts without a person’s say-so",
+          "what_it_does_for_you": "Reviews stay honest and the way Google likes it"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "See how it would work for {{Bella Org}}",
+      "subtext": "A short demo, built around your reviews and your profile.",
+      "button_text": "Book a demo",
+      "button_url": "https://cal.com/onekadian/bizsimpler"
+    }
+  }

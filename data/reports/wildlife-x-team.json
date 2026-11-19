@@ -1,0 +1,197 @@
+{
+    "slug": "wildlife-x-team",
+    "header": {
+      "title": "Wildlife X team",
+      "date": "November 18, 2026",
+      "intro": "This page is the written version of the video I made for Wildlife X team. Everything below is a snapshot from **November 18, 2026**. It’s free, with no signup, and you’re welcome to share it with your team."
+    },
+    "scorecard": {
+      "rows": [
+        {
+          "check": "Rating",
+          "result": "4.5 from 92 reviews",
+          "status": "strong"
+        },
+        {
+          "check": "Reviews with written text",
+          "result": "About 80% of 92",
+          "status": "strong"
+        },
+        {
+          "check": "Reviews with photos",
+          "result": "**0 of 92**",
+          "status": "opportunity"
+        },
+        {
+          "check": "Most recent review",
+          "result": "About 1 month ago",
+          "status": "strong"
+        },
+        {
+          "check": "Owner replies",
+          "result": "92 of 92",
+          "status": "strong"
+        },
+        {
+          "check": "Profile audit score",
+          "result": "92%",
+          "status": "strong"
+        },
+        {
+          "check": "Local map scan (1 search, 5 mile radius)",
+          "result": "Average position 1.39, 95.92% share of top 3",
+          "status": "strong"
+        }
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/WildlifeXTeamGMBAuditNumber.png",
+        "alt": "Google Business Profile audit for Wildlife X team showing a 92% score",
+        "caption": "Profile audit, November 18, 2026"
+      }
+    },
+    "whats_working": {
+      "title": "What’s already working",
+      "paragraphs": [
+        "**92 reviews** with a **4.5 rating**, and about 80% include written text. You’ve replied to **every one of them**, the most recent review came in about **1 month ago**, and you’ve been running the business for 7 years and 3 months."
+      ]
+    },
+    "profile_health": {
+      "rows": [
+        {
+          "priority": "Low 🟡",
+          "finding": "All 39 services have no description",
+          "why_it_helps": "A short description tells customers what’s included and adds relevant wording to the profile",
+          "what_to_do": "Add a one-line description to each service"
+        },
+        {
+          "priority": "Low 🟡",
+          "finding": "No posts found in the last 30 days",
+          "why_it_helps": "Regular posts keep a profile active",
+          "what_to_do": "Post once a month: a tip, a service update or an offer"
+        }
+      ]
+    },
+    "reviews": {
+      "title": "What we found in the reviews",
+      "paragraphs": [
+        "**About 80% of the 92 reviews** include written text, and the most recent was left about 1 month ago. None of the 92 include a photo.",
+        "You’ve replied to **every review**, so none are waiting. Written reviews matter because both Google and future clients read them to understand what you do.",
+        "According to Whitespark’s Local Search Ranking Factors Report, **reviews make up about 20% of local pack ranking** weight."
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/WildlifeXTeamPictureOfReviews.png",
+        "alt": "Google reviews for Wildlife X team showing a 4.5 rating, written text, no photos and owner replies",
+        "size": "small"
+      }
+    },
+    "map_scan": {
+      "title": "Local map scan 🗺️📍",
+      "intro": "We scanned one search around your location, covering a **5 mile radius** area:",
+      "scans": [
+        {
+          "keyword": "attic animal removal near me",
+          "images": [
+            {
+              "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/WildlifeXTeamMapScanTitle.png",
+              "alt": "Scan report for “attic animal removal near me” showing ARP, ATRP and SoLV scores",
+              "border": false
+            },
+            {
+              "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/WildlifeXTeamMapScanMap.png",
+              "alt": "Map of search rankings across the Howell grid for “attic animal removal near me”",
+              "border": false
+            }
+          ]
+        }
+      ],
+      "caveat": "For “attic animal removal near me”, Wildlife X team had an average position of about 1.4 across the grid and showed in the top 3 for about 96% of it, which is a strong result. This is a snapshot of one search on one day, so treat it as a starting point, not a verdict."
+    },
+    "scan_recommendations": {
+      "title": "What the scan recommends",
+      "paragraphs": [
+        "**Competitors.** This is an automated list from the scan tool, not a statement from Google. It names one nearby business with a 100% share of the top 3 on this search, slightly ahead of your 95.92%, and calls it the main one to overtake.",
+        "**Reviews.** Review volume alone does not decide ranking here. Two businesses with 988 and over 2,000 reviews hold only about 2% and 0% of the top 3 share. The tool still notes that another business has 665 reviews against your 92, and suggests building your review count to defend your lead.",
+        "**Authority.** The tool also lists a business with a 5.0 rating and only 10 reviews, and suggests your higher review volume and steady results keep you ahead of it."
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/WildlifeXTeamScanRecommendation.png",
+        "alt": "Scan tool recommendations for Wildlife X team comparing nearby businesses by share of local voice and review count",
+        "border": false
+      }
+    },
+    "strong_review": {
+      "note": "The reviews that tend to help the most do three things: **they name the service, include a photo, and get an owner reply**. Customers can also tap the service they received right in the Google form. Wildlife X team already replies to every review and has written text on most, so a photo and the service name on each new review would complete the set.",
+      "example_images": [
+        {
+          "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/reviewHierarchy.png",
+          "alt": "Review hierarchy graphic showing what makes a Google review stronger",
+          "size": "medium",
+          "border": false
+        },
+        {
+          "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/WildlifeXTeamExampleComment.png",
+          "alt": "Example five-star Google review that names the service, wildlife exclusion",
+          "size": "medium",
+          "border": false
+        }
+      ]
+    },
+    "free_steps": {
+      "title": "Three steps you can take this week",
+      "steps": [
+        "Ask your next few happy clients for a short review that mentions the service they received, such as wildlife exclusion, and a photo of the finished work. None of the 92 reviews have a photo yet.",
+        "Add a one-line description to each of your 39 services, so customers and Google can see what each one includes.",
+        "Publish a Google post this week, such as a before-and-after or a seasonal tip, and keep replying to every new review."
+      ]
+    },
+    "could_mean": {
+      "paragraphs": [
+        "You already have the hardest part, which is a strong ranking, happy clients and a reply on every review. The next step is keeping that lead. When someone in Howell compares a few wildlife removal companies, the profile that shows **reviews naming the services, real photos, and owners who reply** is easier to trust and easier to choose. In practice that means:"
+      ],
+      "bullets": [
+        "A profile that shows **what you do, not just a star rating**",
+        "Photos on your reviews",
+        "A profile that stays active month after month"
+      ]
+    },
+    "how_it_works": {
+      "title": "How Biz{{Simpler}} can help Wildlife X team",
+      "intro": [
+        "**BizSimpler** makes that process easier. We send review requests that guide your clients to **pick the service, add a photo and share their experience** in their own words.",
+        "We manage the photos, and the client approves every review. **You get a steady flow of reviews that follow the way Google likes it.**"
+      ],
+      "rows": [
+        {
+          "feature": "Guided review requests",
+          "what_it_does": "Clients tap the service, add text and a photo",
+          "what_it_does_for_you": "Reviews that name your services, not just stars"
+        },
+        {
+          "feature": "Photo management",
+          "what_it_does": "We help collect and manage client photos",
+          "what_it_does_for_you": "A profile that shows real work"
+        },
+        {
+          "feature": "Automatic replies",
+          "what_it_does": "Every review gets a thank-you",
+          "what_it_does_for_you": "No client left unanswered"
+        },
+        {
+          "feature": "Personal message from you",
+          "what_it_does": "A voice or video thank-you for each client",
+          "what_it_does_for_you": "Clients feel noticed and more likely to leave a review"
+        },
+        {
+          "feature": "Customer approves every review",
+          "what_it_does": "Nothing posts without a person’s say-so",
+          "what_it_does_for_you": "Reviews stay honest and the way Google likes it"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "See how it would work for {{Wildlife X team}}",
+      "subtext": "A short demo, built around your reviews and your profile.",
+      "button_text": "Book a demo",
+      "button_url": "https://cal.com/onekadian/bizsimpler"
+    }
+  }

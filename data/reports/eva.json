@@ -1,0 +1,192 @@
+{
+    "slug": "eva",
+    "header": {
+      "title": "EVA",
+      "date": "November 14, 2026",
+      "intro": "This page is the written version of the video I made for EVA. Everything below is a snapshot from **November 14, 2026**. It’s free, with no signup, and you’re welcome to share it with your team."
+    },
+    "scorecard": {
+      "rows": [
+        {
+          "check": "Rating",
+          "result": "4.9 from 62 reviews",
+          "status": "strong"
+        },
+        {
+          "check": "Reviews with written text",
+          "result": "Most of 62",
+          "status": "strong"
+        },
+        {
+          "check": "Reviews with photos",
+          "result": "**1 of 62**",
+          "status": "opportunity"
+        },
+        {
+          "check": "Most recent review",
+          "result": "About 3 months ago",
+          "status": "room_to_grow"
+        },
+        {
+          "check": "Owner replies",
+          "result": "55 of 62",
+          "status": "strong"
+        },
+        {
+          "check": "Profile audit score",
+          "result": "92%",
+          "status": "strong"
+        },
+        {
+          "check": "Local map scan (1 search, 5 mile radius)",
+          "result": "Average position 21, 0% share of top 3",
+          "status": "opportunity"
+        }
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/EVAGMBAuditNumber.png",
+        "alt": "Google Business Profile audit for EVA showing a 92% score",
+        "caption": "Profile audit, November 14, 2026"
+      }
+    },
+    "whats_working": {
+      "title": "What’s already working",
+      "paragraphs": [
+        "**62 reviews** with a **4.9 rating**, and most of them include written text. You’ve replied to **55 of them**, and you’ve been running the business for 11 years and 9 months."
+      ]
+    },
+    "profile_health": {
+      "rows": [
+        {
+          "priority": "Low 🟡",
+          "finding": "All 12 services have no description",
+          "why_it_helps": "A short description tells customers what’s included and adds relevant wording to the profile",
+          "what_to_do": "Add a one-line description to each service"
+        }
+      ]
+    },
+    "reviews": {
+      "title": "What we found in the reviews",
+      "paragraphs": [
+        "**Most of the 62 reviews** include written text, and the most recent was left about **3 months ago**. Only **1 of the 62** includes a photo.",
+        "You’ve replied to **55 reviews**, and 7 are still waiting for a reply. Written reviews matter because both Google and future clients read them to understand what you do.",
+        "Sixty-two reviews over almost 12 years of business is a modest number for a firm that has placed this many people, so there’s room for more happy clients to be heard.",
+        "According to Whitespark’s Local Search Ranking Factors Report, **reviews make up about 20% of local pack ranking** weight."
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/EVAPictureOfReviews.png",
+        "alt": "Google reviews for EVA showing a 4.9 rating, written text, one photo and owner replies",
+        "size": "small"
+      }
+    },
+    "map_scan": {
+      "title": "Local map scan 🗺️📍",
+      "intro": "We scanned one search around your location, covering a **5 mile radius** area:",
+      "scans": [
+        {
+          "keyword": "law firm staffing near me",
+          "images": [
+            {
+              "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/EVAMapScanTitle.png",
+              "alt": "Scan report for “law firm staffing near me” showing ARP, ATRP and SoLV scores",
+              "border": false
+            },
+            {
+              "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/EVAMapScanMap.png",
+              "alt": "Map of search rankings across the Cleveland grid for “law firm staffing near me”",
+              "border": false
+            }
+          ]
+        }
+      ],
+      "caveat": "For “law firm staffing near me”, EVA had an average position of about 21 across the grid and a 0% share of the top 3. Your clients may also find you through your website, referrals and word of mouth. This is a snapshot of one search on one day, so treat it as a starting point, not a verdict."
+    },
+    "scan_recommendations": {
+      "title": "What the scan recommends",
+      "paragraphs": [
+        "**Competitors.** This is an automated list from the scan tool, not a statement from Google. It lists five nearby firms it sees as within reach. Four have between 8 and 15 reviews, and one has a 1.0 rating.",
+        "**Reviews.** For the firms with few reviews, the tool suggests gathering more client testimonials and growing your review volume. Your 62 reviews are well ahead of theirs, and the tool treats your 4.9 rating as something to build on.",
+        "**Visibility.** The tool also points to profile optimization and local SEO work. Your Share of Local Voice is 0%, meaning the profile did not appear in the top 3 results across the grid for this search."
+      ],
+      "image": {
+        "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/EVAScanRecommendation.png",
+        "alt": "Scan tool recommendations for EVA listing nearby firms with low review counts",
+        "border": false
+      }
+    },
+    "strong_review": {
+      "note": "The reviews that tend to help the most do three things: **they name the service, include a photo, and get an owner reply**. Customers can also tap the service they received right in the Google form. EVA already has written reviews on most and an owner reply on most, so a photo and the service name on each new review would complete the set.",
+      "example_images": [
+        {
+          "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/reviewHierarchy.png",
+          "alt": "Review hierarchy graphic showing what makes a Google review stronger",
+          "size": "medium",
+          "border": false
+        },
+        {
+          "url": "https://urlamxgmcaxiucwkaoxr.supabase.co/storage/v1/object/public/BizSimplerImages/EVAExampleComment.png",
+          "alt": "Example five-star Google review that names the service, fractional executive staffing",
+          "size": "medium",
+          "border": false
+        }
+      ]
+    },
+    "free_steps": {
+      "title": "Three steps you can take this week",
+      "steps": [
+        "Ask your next few happy clients for a short review that mentions the service they received, such as fractional executive staffing, and a photo if they’re comfortable. Only 1 of your 62 reviews has a photo.",
+        "Add a one-line description to each of your 12 services, so customers and Google can see what each one includes.",
+        "Reply to the 7 reviews still waiting for a thank-you, and mention the service in each reply."
+      ]
+    },
+    "could_mean": {
+      "paragraphs": [
+        "You already have the hardest part, which is nearly 12 years of work and a strong base of happy clients. The next step is making that visible. When someone in Cleveland compares a few staffing firms, the profile that shows **reviews naming the services, real photos, and owners who reply** is easier to trust and easier to choose. In practice that means:"
+      ],
+      "bullets": [
+        "A profile that shows **what you do, not just a star rating**",
+        "Photos that show real work behind the reviews",
+        "Every client getting a thank-you"
+      ]
+    },
+    "how_it_works": {
+      "title": "How Biz{{Simpler}} can help EVA",
+      "intro": [
+        "**BizSimpler** makes that process easier. We send review requests that guide your clients to **pick the service, add a photo and share their experience** in their own words.",
+        "We manage the photos, and the client approves every review. **You get a steady flow of reviews that follow the way Google likes it.**"
+      ],
+      "rows": [
+        {
+          "feature": "Guided review requests",
+          "what_it_does": "Clients tap the service, add text and a photo",
+          "what_it_does_for_you": "Reviews that name your services, not just stars"
+        },
+        {
+          "feature": "Photo management",
+          "what_it_does": "We help collect and manage client photos",
+          "what_it_does_for_you": "A profile that shows real work"
+        },
+        {
+          "feature": "Automatic replies",
+          "what_it_does": "Every review gets a thank-you",
+          "what_it_does_for_you": "No client left unanswered"
+        },
+        {
+          "feature": "Personal message from you",
+          "what_it_does": "A voice or video thank-you for each client",
+          "what_it_does_for_you": "Clients feel noticed and more likely to leave a review"
+        },
+        {
+          "feature": "Customer approves every review",
+          "what_it_does": "Nothing posts without a person’s say-so",
+          "what_it_does_for_you": "Reviews stay honest and the way Google likes it"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "See how it would work for {{EVA}}",
+      "subtext": "A short demo, built around your reviews and your profile.",
+      "button_text": "Book a demo",
+      "button_url": "https://cal.com/onekadian/bizsimpler"
+    }
+  }
