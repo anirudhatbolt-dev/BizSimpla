@@ -6,6 +6,9 @@ import {
 } from './blocks';
 import { ReportImage } from './ReportImage';
 import { CtaButton } from './Tracking';
+import { DownloadPdfButton } from './DownloadPdfButton';
+
+const PDF_ENABLED = false; // change to true to bring the Download PDF button back
 
 /** Same soft gradient as the banner; reused by the closing CTA card. */
 const BRAND_GRADIENT =
@@ -14,7 +17,7 @@ const BRAND_GRADIENT =
 export const DEFAULT_BOOKING_URL = 'https://cal.com/onekadian/bizsimpler';
 const bookingUrl = (r: Report) => r.cta?.button_url ?? DEFAULT_BOOKING_URL;
 
-/** Same brand bar as the homepage. Uses your existing globals.css classes. */
+/** Same brand bar as the homepage. Uses your existing globals.css classes. Hidden in the PDF. */
 export function SiteBar({ report }: { report: Report }) {
   return (
     <header className="site-header print:hidden">
@@ -23,9 +26,13 @@ export function SiteBar({ report }: { report: Report }) {
           <span className="brand-mark"><Star className="h-4 w-4 fill-current" /></span>
           <span>Biz Simpler<span className="brand-dot">.</span></span>
         </a>
-        <CtaButton href={bookingUrl(report)} slug={report.slug} location="top" className="!px-4 !py-2 text-sm">
-          {report.cta?.button_text ?? 'Book a call'} <ArrowRight className="h-4 w-4" />
-        </CtaButton>
+        <div className="flex items-center gap-2">
+          {/* <DownloadPdfButton slug={report.slug} title={report.header.title} /> */}
+          {PDF_ENABLED && <DownloadPdfButton slug={report.slug} title={report.header.title} />}
+          <CtaButton href={bookingUrl(report)} slug={report.slug} location="top" className="!px-4 !py-2 text-sm">
+            {report.cta?.button_text ?? 'Book a call'} <ArrowRight className="h-4 w-4" />
+          </CtaButton>
+        </div>
       </div>
     </header>
   );
@@ -36,11 +43,11 @@ function ImageStack({ images }: { images: ImageBlock[] }) {
   return <div>{images.map((img) => <ReportImage key={img.url} image={img} />)}</div>;
 }
 
-// 1. Header
+// 1. Header (page 1 of the PDF, together with the scorecard)
 export function HeaderSection({ report }: { report: Report }) {
   const h = report.header;
   return (
-    <>
+    <div className="report-cover">
       <div className="relative overflow-hidden px-6 py-10 sm:py-14" style={{ background: BRAND_GRADIENT }}>
         <Sun className="absolute right-6 top-6 h-8 w-8 text-[#f5c451]" aria-hidden />
         <p className="relative font-heading text-5xl font-bold leading-[1.05] text-[#2b2b2b] sm:text-6xl">
@@ -48,6 +55,14 @@ export function HeaderSection({ report }: { report: Report }) {
         </p>
       </div>
       <div className="space-y-5 px-5 pt-8 sm:px-10">
+        {/* <div className="flex justify-end print:hidden">
+          <DownloadPdfButton slug={report.slug} title={h.title} />
+        </div> */}
+        {PDF_ENABLED && (
+  <div className="flex justify-end print:hidden">
+    <DownloadPdfButton slug={report.slug} title={h.title} />
+  </div>
+)}
         <div className="space-y-1">
           <h1 className="font-heading text-3xl font-bold leading-tight text-[#2b2b2b] sm:text-4xl">{h.title}</h1>
           {h.subtitle && <p className="text-lg text-neutral-600">{h.subtitle}</p>}
@@ -60,16 +75,16 @@ export function HeaderSection({ report }: { report: Report }) {
           </div>
         )}
       </div>
-    </>
+    </div>
   );
 }
 
-// 2. Scorecard
+// 2. Scorecard (stays on page 1 in the PDF via report-flow)
 export function ScorecardSection({ report }: { report: Report }) {
   const s = report.scorecard;
   if (!s?.rows?.length) return null;
   return (
-    <Section id="scorecard" title={s.title}>
+    <Section id="scorecard" title={s.title} className="report-flow">
       <DataTable
         rows={s.rows}
         columns={[
@@ -186,12 +201,12 @@ export function PlanSection({ report }: { report: Report }) {
   );
 }
 
-// 13. CTA
+// 13. CTA (own page in the PDF; the button is hidden in print, so the link shows as text)
 export function CtaSection({ report }: { report: Report }) {
   const c = report.cta;
   if (!c) return null;
   return (
-    <section className="mt-12 rounded-3xl px-6 py-12 text-center sm:px-10 sm:py-14" style={{ background: BRAND_GRADIENT }}>
+    <section className="report-cta mt-12 rounded-3xl px-6 py-12 text-center sm:px-10 sm:py-14" style={{ background: BRAND_GRADIENT }}>
       <h2 className="mx-auto max-w-md font-heading text-3xl font-bold leading-tight text-[#2b2b2b] sm:text-4xl">
         <RichText text={c.heading} />
       </h2>
@@ -204,6 +219,9 @@ export function CtaSection({ report }: { report: Report }) {
       >
         {c.button_text} <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
       </CtaButton>
+      <p className="mt-6 hidden text-lg font-semibold text-[#2b2b2b] print:block">
+        {bookingUrl(report).replace(/^https?:\/\//, '')}
+      </p>
       {c.note && <p className="mt-4 text-sm text-neutral-600">{c.note}</p>}
     </section>
   );
@@ -214,7 +232,7 @@ export function ReportFooter({ report }: { report: Report }) {
   const f = report.footer;
   if (!f || !(f.method || f.tools?.length || f.scan_date || f.sources?.length || f.disclaimer)) return null;
   return (
-    <footer className="mt-10 space-y-3 border-t-2 border-[#e4e4e4] pt-6 text-xs leading-relaxed text-neutral-500">
+    <footer className="mt-10 space-y-3 border-t-2 border-[#e4e4e4] pt-6 text-xs leading-relaxed text-neutral-500 print:mx-11">
       {f.method && <p><strong className="text-neutral-700">Method:</strong> <RichText text={f.method} /></p>}
       {f.tools?.length && <p><strong className="text-neutral-700">Tools used:</strong> {f.tools.join(', ')}</p>}
       {f.scan_date && <p><strong className="text-neutral-700">Scan date:</strong> {f.scan_date}</p>}

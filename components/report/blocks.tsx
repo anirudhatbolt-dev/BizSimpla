@@ -95,10 +95,16 @@ export function DataTable<T extends object>({
   );
 }
 
-/** Every section: one gap above (mt-10), centered heading, and a single gap (space-y-5) between its items. */
-export function Section({ id, title, children }: { id?: string; title?: string; children: ReactNode }) {
+/**
+ * Every section: one gap above (mt-10), centered heading, and a single gap (space-y-5) between its items.
+ * "report-page" makes each section start a new page in the PDF (see report-print.css).
+ * Pass className="report-flow" to keep a section on the previous page instead.
+ */
+export function Section({
+  id, title, children, className = '',
+}: { id?: string; title?: string; children: ReactNode; className?: string }) {
   return (
-    <section id={id} className="mt-10">
+    <section id={id} className={`report-page mt-10 ${className}`}>
       {title && <h2 className="mb-5 text-center font-heading text-2xl font-bold leading-tight text-[#2b2b2b] sm:text-4xl"><RichText text={title} /></h2>}
       <div className="space-y-5">{children}</div>
     </section>

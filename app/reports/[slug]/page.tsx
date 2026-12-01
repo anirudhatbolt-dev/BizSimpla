@@ -32,12 +32,13 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
 
   return (
     <div className={`${heading.variable} ${body.variable} min-h-screen bg-[#f3f3f3] font-body print:bg-white`} style={{ fontFamily: 'var(--font-body), system-ui, sans-serif' }}>
-      <style>{`.font-heading{font-family:var(--font-heading),system-ui,sans-serif}@media print{@page{margin:14mm}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}`}</style>
+      {/* Page size and margins for print now live in globals.css (@page), so only fonts and color-adjust stay here. */}
+      <style>{`.font-heading{font-family:var(--font-heading),system-ui,sans-serif}@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}`}</style>
       <PageViewTracker slug={slug} />
       <SiteBar report={report} />
-      <main className="mx-auto my-0 max-w-[760px] overflow-hidden bg-white sm:my-6 sm:rounded-3xl print:my-0 print:max-w-none print:rounded-none">
+      <main className="report-root mx-auto my-0 max-w-[760px] overflow-hidden bg-white sm:my-6 sm:rounded-3xl print:my-0 print:max-w-none print:rounded-none">
         <HeaderSection report={report} />
-        <div className="px-5 pb-10 sm:px-10">
+        <div className="px-5 pb-10 sm:px-10 print:px-0 print:pb-0">
           <ScorecardSection report={report} />
           <TextSection block={report.whats_working} fallbackTitle="What's working" id="working" />
           <ProfileHealthSection report={report} />

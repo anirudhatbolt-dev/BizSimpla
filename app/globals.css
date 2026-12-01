@@ -63,3 +63,47 @@
 .cta-section { padding-top: 110px; padding-bottom: 110px; }.cta-card { position: relative; overflow: hidden; padding: 82px 30px; border-radius: 23px; color: var(--ink); background: var(--surface); text-align: center; box-shadow: 0 25px 50px rgba(17,17,17,.06); border: 1px solid var(--line); }.cta-card h2 { position: relative; max-width: 780px; margin: 19px auto 15px; font-size: clamp(35px, 5vw, 59px); line-height: 1.03; letter-spacing: -.065em; }.cta-card h2 span { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 5px; text-underline-offset: 7px; }.cta-card p { position: relative; margin: 0 0 29px; color: var(--muted-ink); font-size: 17px; }.site-footer { border-top: 1px solid var(--line); background: #fff; }.footer-inner { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 28px; min-height: 100px; }.footer-note, .copyright { color: #8b919c; font-size: 14px; }.copyright { margin: 0; }
 @media (max-width: 800px) { .desktop-nav, .desktop-actions { display: none; }.mobile-menu-button { display: grid; place-items: center; padding: 7px; border: 0; color: var(--ink); background: transparent; }.mobile-menu-button svg { width: 23px; }.mobile-nav { display: grid; gap: 18px; padding: 18px 20px 24px; border-top: 1px solid var(--line); color: #5c6370; font-size: 14px; font-weight: 700; }.mobile-nav .button { width: max-content; color: #fff; }.hero-section { padding-top: 65px; }.hero-content h1 { font-size: clamp(38px, 9vw, 56px); line-height: 1.12; }.hero-copy { font-size: 17px; }.section { padding: 78px 0; }.feature-list { gap: 50px; }.feature-row, .feature-row-reverse { display: flex; flex-direction: column; gap: 22px; min-height: auto; align-items: stretch; }.feature-row-reverse .feature-copy-card, .feature-row-reverse .feature-visual { order: initial; }.feature-copy-card { padding: 32px 26px; }.feature-copy-card h3 { margin-bottom: 23px; }.feature-visual img { width: min(100%, 320px); }.founder-section { padding: 75px 0; }.founder-inner { grid-template-columns: 1fr; gap: 18px; }.founder-title { font-size: 57px; }.founder-copy { font-size: 17px; }.cta-card { padding: 60px 24px; }.footer-inner { grid-template-columns: 1fr; justify-items: center; gap: 14px; padding: 35px 0; text-align: center; }.footer-links { gap: 18px; }.footer-note { margin: 0; } }
 @media (max-width: 480px) { .page-shell, .narrow-shell, .site-header-inner { width: min(100% - 32px, 1180px); }.hero-actions { flex-direction: column; }.hero-actions .button { width: 100%; }.hero-proof { gap: 10px; font-size: 10px; }.hero-visual { margin-top: 40px; }.section-intro { margin-bottom: 42px; }.feature-copy-card { padding: 29px 22px; }.step { grid-template-columns: 38px 1fr; gap: 14px; }.step-number { width: 38px; height: 38px; font-size: 17px; }.step p { margin-top: 0; font-size: 17px; }.cta-card h2 { font-size: 37px; } }
+
+
+/* ================= REPORT PDF (print) ================= */
+
+/* Page size = 4:5 portrait, which reads best on a phone in LinkedIn.
+   720px wide keeps Tailwind's sm: styles on (desktop type sizes). */
+@page {
+  size: 720px 900px;
+  margin: 0;
+}
+
+@media print {
+  /* Slightly larger base type: every rem-based size scales up with it.
+     This is the knob for readability on phones. Try 18px to 21px. */
+  html { font-size: 19px; background: #fff; }
+  body { background: #fff; }
+
+  /* Keep gradients, chips and table fills in the PDF */
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Remove the centered web column so content fills the page width */
+  .report-root { max-width: none !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+
+  /* One topic per page */
+  .report-page {
+    break-before: page;
+    page-break-before: always;
+    margin-top: 0 !important;
+    padding: 48px 44px;
+  }
+
+  /* Sections that stay on the cover page, under the header */
+  .report-flow { break-before: auto; page-break-before: auto; margin-top: 0 !important; padding: 28px 44px 0; }
+
+  /* Header padding in the PDF */
+  .report-cover > div:last-child { padding-left: 44px; padding-right: 44px; }
+
+  /* The closing CTA card gets its own page too */
+  .report-cta { break-before: page; page-break-before: always; margin: 48px 44px 0 !important; }
+
+  /* Never split a row, image or box across pages */
+  tr, figure, .break-inside-avoid { break-inside: avoid; page-break-inside: avoid; }
+  h2 { break-after: avoid; }
+}
